@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "matphase"
+version = "1.0.0"
+description = "Generalized phase and instantaneous spiral detection for cortical fMRI on the flat fs_LR surface"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.13",
+    "pandas>=2.0",
+    "nibabel>=5.0",
+    "tqdm>=4.60",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

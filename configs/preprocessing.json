@@ -1,0 +1,20 @@
+{
+  "description": "Preprocessing used in the psychedelic spiral manuscript (HCP fs_LR 32k CIFTI, TR = 2 s).",
+  "downsample_rate": 2,
+  "interpolation_method": "cubic",
+  "interpolation_coordinate_system": "physical",
+  "grid_range_mm": {
+    "left":  {"x": [-250.0, 250.0], "y": [-150.0, 200.0]},
+    "right": {"x": [-270.0, 230.0], "y": [-180.0, 170.0]}
+  },
+  "filter_low_freq_hz": 0.01,
+  "filter_high_freq_hz": 0.1,
+  "filter_order": 4,
+  "filter_method": "sosfiltfilt",
+  "filter_padtype": "odd",
+  "filter_precision": "float32",
+  "temporal_demean": true,
+  "sigma_scales": [29.35, 14.93],
+  "spatial_filter_mode": "dog",
+  "generalized_phase_sigma": 4.25
+}

@@ -1,0 +1,6 @@
+# Versions used to produce the manuscript results (Python 3.11.13)
+numpy==2.3.5
+scipy==1.16.3
+pandas==2.3.3
+nibabel==5.4.2
+tqdm==4.67.1
